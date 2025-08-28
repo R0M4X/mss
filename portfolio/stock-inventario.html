@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stock Inventario - Michelin Software Solutions</title>
+    <meta name="description" content="Sistema integral de gestión de inventarios con control de stock en tiempo real, códigos de barras y alertas automáticas.">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="../favicon.png">
+    
+    <!-- Font Awesome para iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS externo -->
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <!-- Header principal -->
+    <header class="header" id="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <!-- Logo con favicon y nombre de la empresa -->
+                <a href="../index.html" class="nav-logo">
+                    <img src="../favicon.png" alt="Michelin Software Solutions Logo">
+                    <h1>Michelin Software Solutions</h1>
+                </a>
+                
+                <!-- Menú de navegación -->
+                <ul class="nav-menu" id="nav-menu">
+                    <li class="nav-item">
+                        <a href="../index.html#inicio" class="nav-link">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="../index.html#servicios" class="nav-link">Servicios</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a href="#" class="nav-link">
+                            Portfolio
+                            <i class="fas fa-chevron-down dropdown-icon"></i>
+                        </a>
+                        <div class="dropdown-menu">
+                            <a href="analizador-suelo.html" class="dropdown-item">
+                                <i class="fas fa-seedling"></i>
+                                Analizador de Suelo
+                            </a>
+                            <a href="stock-inventario.html" class="dropdown-item">
+                                <i class="fas fa-boxes"></i>
+                                Stock Inventario
+                            </a>
+                            <a href="turnero-farmacia.html" class="dropdown-item">
+                                <i class="fas fa-pills"></i>
+                                Turnero Farmacia
+                            </a>
+                        </div>
+                    </li>
+                    <li class="nav-item">
+                        <a href="../index.html#contacto" class="nav-link">Contacto</a>
+                    </li>
+                </ul>
+                
+                <!-- Botón hamburguesa para móvil -->
+                <div class="hamburger" id="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero de proyecto -->
+    <section class="project-hero">
+        <div class="container">
+            <a href="../index.html" class="back-link">
+                <i class="fas fa-arrow-left"></i>
+                Volver al inicio
+            </a>
+            <h1>Sistema de Stock e Inventario</h1>
+            <p>Solución completa para la gestión automatizada de inventarios con control de stock en tiempo real, códigos de barras y reportes avanzados.</p>
+        </div>
+    </section>
+
+    <!-- Contenido del proyecto -->
+    <section class="project-content">
+        <div class="container">
+            <div class="project-grid">
+                <div class="project-details">
+                    <h2>Descripción del Proyecto</h2>
+                    <p>
+                        El Sistema de Stock e Inventario es una plataforma web robusta diseñada para empresas que necesitan un control preciso de sus productos y mercancías. La solución integra tecnología de códigos de barras, alertas automáticas y análisis de datos para optimizar la gestión del inventario.
+                    </p>
+                    
+                    <p>
+                        El sistema permite realizar seguimiento completo del ciclo de vida de los productos, desde el ingreso hasta la venta, incluyendo control de lotes, fechas de vencimiento, ubicaciones de almacén y movimientos de stock. La interfaz intuitiva facilita operaciones como entradas, salidas, transferencias y ajustes de inventario.
+                    </p>
+
+                    <p>
+                        Con funcionalidades avanzadas como predicción de demanda, punto de reorden automático y generación de reportes detallados, el sistema ayuda a las empresas a reducir costos, evitar quiebres de stock y optimizar sus operaciones de almacén.
+                    </p>
+
+                    <div class="tech-stack">
+                        <h3>Tecnologías Utilizadas</h3>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Vue.js</span>
+                            <span class="tech-tag">Laravel</span>
+                            <span class="tech-tag">PHP</span>
+                            <span class="tech-tag">MySQL</span>
+                            <span class="tech-tag">Barcode Scanner</span>
+                            <span class="tech-tag">Bootstrap</span>
+                            <span class="tech-tag">Chart.js</span>
+                            <span class="tech-tag">API REST</span>
+                            <span class="tech-tag">PWA</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-info">
+                    <h3>Información del Proyecto</h3>
+                    <div class="info-item">
+                        <span class="info-label">Cliente:</span>
+                        <span class="info-value">LogiSupply Corp</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Duración:</span>
+                        <span class="info-value">4 meses</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Equipo:</span>
+                        <span class="info-value">3 desarrolladores</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Tipo:</span>
+                        <span class="info-value">Web App + PWA</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Estado:</span>
+                        <span class="info-value">Completado</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-barcode"></i>
+                    </div>
+                    <h3>Códigos de Barras</h3>
+                    <p>Escaneo y generación de códigos de barras para agilizar las operaciones de entrada y salida de productos, reduciendo errores humanos.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-warehouse"></i>
+                    </div>
+                    <h3>Gestión Multi-Almacén</h3>
+                    <p>Control de inventario en múltiples ubicaciones con transferencias automáticas entre almacenes y seguimiento de ubicaciones específicas.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-exclamation-triangle"></i>
+                    </div>
+                    <h3>Alertas Inteligentes</h3>
+                    <p>Notificaciones automáticas por stock bajo, productos próximos a vencer y movimientos inusuales en el inventario.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-analytics"></i>
+                    </div>
+                    <h3>Análisis de Demanda</h3>
+                    <p>Algoritmos predictivos que analizan patrones de consumo históricos para optimizar niveles de stock y pedidos.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <h3>Control de Lotes</h3>
+                    <p>Seguimiento detallado por lotes y fechas de vencimiento con sistema FIFO (First In, First Out) automatizado.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-pie"></i>
+                    </div>
+                    <h3>Reportes Avanzados</h3>
+                    <p>Dashboard con métricas en tiempo real, reportes de movimientos, análisis de rotación y exportación de datos en múltiples formatos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Michelin Software Solutions</h3>
+                    <p>
+                        Desarrollamos soluciones de software innovadoras que impulsan 
+                        el crecimiento de tu negocio en la era digital.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Portfolio</h4>
+                    <ul>
+                        <li><a href="analizador-suelo.html">Analizador de Suelo</a></li>
+                        <li><a href="stock-inventario.html">Stock Inventario</a></li>
+                        <li><a href="turnero-farmacia.html">Turnero Farmacia</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <ul>
+                        <li><i class="fas fa-envelope"></i> info@michelinsoftware.com</li>
+                        <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Michelin Software Solutions. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

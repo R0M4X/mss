@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Michelin Software Solutions - Desarrollo de Software Profesional</title>
+    <meta name="description" content="Servicios profesionales de desarrollo de software, aplicaciones web y móviles. Soluciones tecnológicas a medida para tu empresa.">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="favicon.png">
+    
+    <!-- Font Awesome para iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS externo -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Header principal -->
+    <header class="header" id="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <!-- Logo con favicon y nombre de la empresa -->
+                <div class="nav-logo">
+                    <img src="favicon.png" alt="Michelin Software Solutions Logo">
+                    <h1>Michelin Software Solutions</h1>
+                </div>
+                
+                <!-- Menú de navegación -->
+                <ul class="nav-menu" id="nav-menu">
+                    <li class="nav-item">
+                        <a href="#inicio" class="nav-link">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#servicios" class="nav-link">Servicios</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a href="#" class="nav-link">
+                            Portfolio
+                            <i class="fas fa-chevron-down dropdown-icon"></i>
+                        </a>
+                        <div class="dropdown-menu">
+                            <a href="portfolio/analizador-suelo.html" class="dropdown-item">
+                                <i class="fas fa-seedling"></i>
+                                Analizador de Suelo
+                            </a>
+                            <a href="portfolio/stock-inventario.html" class="dropdown-item">
+                                <i class="fas fa-boxes"></i>
+                                Stock Inventario
+                            </a>
+                            <a href="portfolio/turnero-farmacia.html" class="dropdown-item">
+                                <i class="fas fa-pills"></i>
+                                Turnero Farmacia
+                            </a>
+                        </div>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contacto" class="nav-link">Contacto</a>
+                    </li>
+                </ul>
+                
+                <!-- Botón hamburguesa para móvil -->
+                <div class="hamburger" id="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Sección Hero/Inicio -->
+    <section id="inicio" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">Desarrollamos Soluciones de Software Innovadoras</h1>
+                <p class="hero-description">
+                    Transformamos tus ideas en aplicaciones web y móviles de alta calidad. 
+                    Soluciones tecnológicas personalizadas para impulsar tu negocio.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#servicios" class="btn btn-primary">Ver Servicios</a>
+                    <a href="#contacto" class="btn btn-secondary">Contactar</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Servicios -->
+    <section id="servicios" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Nuestros Servicios</h2>
+                <p class="section-description">
+                    Ofrecemos un amplio rango de servicios de desarrollo de software 
+                    adaptados a las necesidades específicas de tu empresa.
+                </p>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Servicio 1: Desarrollo Web -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3 class="service-title">Desarrollo Web</h3>
+                    <p class="service-description">
+                        Aplicaciones web modernas y responsivas utilizando las últimas tecnologías. 
+                        Frontend y backend optimizados para rendimiento máximo.
+                    </p>
+                    <ul class="service-features">
+                        <li>React, Vue.js, Angular</li>
+                        <li>Node.js, Python, PHP</li>
+                        <li>Bases de datos SQL y NoSQL</li>
+                    </ul>
+                </div>
+
+                <!-- Servicio 2: Aplicaciones Móviles -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3 class="service-title">Aplicaciones Móviles</h3>
+                    <p class="service-description">
+                        Apps nativas e híbridas para iOS y Android. Experiencias de usuario 
+                        intuitivas y funcionalidades avanzadas.
+                    </p>
+                    <ul class="service-features">
+                        <li>React Native, Flutter</li>
+                        <li>iOS (Swift) y Android (Kotlin)</li>
+                        <li>Integración con APIs</li>
+                    </ul>
+                </div>
+
+                <!-- Servicio 3: Sistemas Empresariales -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3 class="service-title">Sistemas Empresariales</h3>
+                    <p class="service-description">
+                        Soluciones ERP, CRM y sistemas de gestión personalizados. 
+                        Automatización de procesos y optimización de operaciones.
+                    </p>
+                    <ul class="service-features">
+                        <li>Sistemas de gestión (ERP/CRM)</li>
+                        <li>Automatización de procesos</li>
+                        <li>Integraciones empresariales</li>
+                    </ul>
+                </div>
+
+                <!-- Servicio 4: E-commerce -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <h3 class="service-title">E-commerce</h3>
+                    <p class="service-description">
+                        Tiendas online completas con gestión de inventario, pagos seguros 
+                        y herramientas de marketing digital integradas.
+                    </p>
+                    <ul class="service-features">
+                        <li>Shopify, WooCommerce, custom</li>
+                        <li>Pasarelas de pago seguras</li>
+                        <li>SEO y marketing digital</li>
+                    </ul>
+                </div>
+
+                <!-- Servicio 5: Consultoría IT -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3 class="service-title">Consultoría IT</h3>
+                    <p class="service-description">
+                        Asesoramiento tecnológico estratégico, auditorías de sistemas 
+                        y planificación de arquitecturas de software escalables.
+                    </p>
+                    <ul class="service-features">
+                        <li>Auditorías de sistemas</li>
+                        <li>Arquitectura de software</li>
+                        <li>Estrategia tecnológica</li>
+                    </ul>
+                </div>
+
+                <!-- Servicio 6: Mantenimiento -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3 class="service-title">Mantenimiento y Soporte</h3>
+                    <p class="service-description">
+                        Soporte técnico continuo, actualizaciones de seguridad 
+                        y mantenimiento preventivo para tus aplicaciones.
+                    </p>
+                    <ul class="service-features">
+                        <li>Soporte 24/7</li>
+                        <li>Actualizaciones de seguridad</li>
+                        <li>Optimización de rendimiento</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Contacto -->
+    <section id="contacto" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Contacto</h2>
+                <p class="section-description">
+                    ¿Tienes un proyecto en mente? Contáctanos y trabajemos juntos 
+                    para convertir tu idea en realidad.
+                </p>
+            </div>
+            
+            <div class="contact-content">
+                <!-- Información de contacto -->
+                <div class="contact-info">
+                    <h3>Información de Contacto</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <strong>Email</strong>
+                            <p>info@michelinsoftware.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <strong>Teléfono</strong>
+                            <p>+1 (555) 123-4567</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <strong>Ubicación</strong>
+                            <p>Disponible para proyectos remotos</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <strong>Horario</strong>
+                            <p>Lun - Vie: 9:00 AM - 6:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Formulario de contacto -->
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Nombre completo *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">Teléfono</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="company">Empresa</label>
+                        <input type="text" id="company" name="company">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="service">Servicio de interés</label>
+                        <select id="service" name="service">
+                            <option value="">Selecciona un servicio</option>
+                            <option value="desarrollo-web">Desarrollo Web</option>
+                            <option value="aplicaciones-moviles">Aplicaciones Móviles</option>
+                            <option value="sistemas-empresariales">Sistemas Empresariales</option>
+                            <option value="ecommerce">E-commerce</option>
+                            <option value="consultoria">Consultoría IT</option>
+                            <option value="mantenimiento">Mantenimiento y Soporte</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Mensaje *</label>
+                        <textarea id="message" name="message" rows="5" required 
+                                  placeholder="Cuéntanos sobre tu proyecto..."></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary btn-full">
+                        <i class="fas fa-paper-plane"></i>
+                        Enviar Mensaje
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Michelin Software Solutions</h3>
+                    <p>
+                        Desarrollamos soluciones de software innovadoras que impulsan 
+                        el crecimiento de tu negocio en la era digital.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Servicios</h4>
+                    <ul>
+                        <li><a href="#servicios">Desarrollo Web</a></li>
+                        <li><a href="#servicios">Aplicaciones Móviles</a></li>
+                        <li><a href="#servicios">Sistemas Empresariales</a></li>
+                        <li><a href="#servicios">E-commerce</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <ul>
+                        <li><i class="fas fa-envelope"></i> info@michelinsoftware.com</li>
+                        <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Michelin Software Solutions. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
